@@ -176,6 +176,22 @@ for (const [source, target] of redirects) {
   if (!sourceSlug || !targetSlug) continue;
   if (!existsSync(`blog/${sourceSlug}.html`)) fail('_redirects', `원본 파일이 없습니다: ${source}`);
   if (!existsSync(`blog/${targetSlug}.html`)) fail('_redirects', `대상 파일이 없습니다: ${target}`);
+
+  /* 2026-11-30 301 로 넘기는 옛 주소를 내부 링크가 아직 가리키는지 본다.
+   *
+   * police-investigation-first-response 를 301 로 돌려놓고도 글 80편이
+   * 옛 주소를 걸고 있었다. 링크 114개가 날마다 한 번씩 튕겼다.
+   * 바깥에서 크롤하는 SEO crosscheck 가 엿새 뒤에 알려 줬는데 그건 발행이 끝난 뒤다.
+   * ;;여기서 막으면 올라가기 전에 걸린다.;; */
+  const linkers = [];
+  for (const file of readdirSync('blog')) {
+    if (!file.endsWith('.html') || file === `${sourceSlug}.html`) continue;
+    if (read(`blog/${file}`).includes(sourceSlug)) linkers.push(file);
+  }
+  if (linkers.length) {
+    fail('_redirects',
+      `301 로 넘기는 옛 주소를 ${linkers.length}개 글이 아직 링크합니다 (${source}) — ${linkers.slice(0, 3).join(', ')}${linkers.length > 3 ? ' …' : ''}`);
+  }
 }
 
 if (existsSync('sitemap.xml')) {
