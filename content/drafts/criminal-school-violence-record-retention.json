@@ -22,8 +22,13 @@
     }
   ],
   "related": [
-    { "href": "/blog/jeonju-criminal-lawyer-early-response", "label": "조사 연락을 받은 초기에 정리해 둘 것" },
-    { "href": "/blog/jeonju-criminal-lawyer-early-response", "label": "학교 절차와 함께 경찰 조사가 진행될 때" }
-  ],
-  "publishAt": "2026-12-03"
+    {
+      "href": "/blog/jeonju-criminal-lawyer-early-response",
+      "label": "조사 연락을 받은 초기에 정리해 둘 것"
+    },
+    {
+      "href": "/blog/jeonju-criminal-lawyer-early-response",
+      "label": "학교 절차와 함께 경찰 조사가 진행될 때"
+    }
+  ]
 }

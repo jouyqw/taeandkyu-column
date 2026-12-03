@@ -22,8 +22,13 @@
     }
   ],
   "related": [
-    { "href": "/blog/divorce-양육비-산정-전-체크리스트-기본-준비-2026-07-07", "label": "양육비 산정 전에 정리해 둘 자료" },
-    { "href": "/blog/divorce-unpaid-child-support-response", "label": "밀린 양육비에 대응하는 순서" }
-  ],
-  "publishAt": "2026-12-04"
+    {
+      "href": "/blog/divorce-양육비-산정-전-체크리스트-기본-준비-2026-07-07",
+      "label": "양육비 산정 전에 정리해 둘 자료"
+    },
+    {
+      "href": "/blog/divorce-unpaid-child-support-response",
+      "label": "밀린 양육비에 대응하는 순서"
+    }
+  ]
 }
