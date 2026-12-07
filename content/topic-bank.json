@@ -166,6 +166,54 @@
       {
         "slug": "criminal-record-expungement",
         "title": "전과 기록이 남는 범위와 조회되는 곳"
+      },
+      {
+        "slug": "criminal-dui-first-offense-standard",
+        "title": "음주운전초범, 수치 구간마다 처분이 어디서 갈리나"
+      },
+      {
+        "slug": "criminal-dui-fine-calculation",
+        "title": "음주운전벌금은 무엇으로 정해지나 — 수치·사고·전력"
+      },
+      {
+        "slug": "criminal-dui-license-revocation",
+        "title": "음주운전면허취소, 형사처벌과 행정처분은 따로 간다"
+      },
+      {
+        "slug": "criminal-dui-measurement-refusal",
+        "title": "음주측정거부가 수치보다 무거워지는 경우"
+      },
+      {
+        "slug": "criminal-dui-three-strikes",
+        "title": "음주운전삼진아웃 — 전력이 몇 년까지 따라붙나"
+      },
+      {
+        "slug": "criminal-dui-yunchangho-act",
+        "title": "윤창호법이 바꾼 것과 지금 적용되는 기준"
+      },
+      {
+        "slug": "criminal-dui-accident-injury",
+        "title": "음주운전사고로 사람이 다쳤을 때 달라지는 절차"
+      },
+      {
+        "slug": "criminal-dangerous-driving-injury",
+        "title": "위험운전치상, 교통사고와 무엇이 다른가"
+      },
+      {
+        "slug": "criminal-dui-bicycle-scooter",
+        "title": "자전거·킥보드 음주운전도 처벌되나"
+      },
+      {
+        "slug": "criminal-hit-and-run-injury",
+        "title": "도주치상 — 몰랐다는 말이 통하지 않는 자리"
+      },
+      {
+        "slug": "criminal-dui-year-end-crackdown",
+        "title": "연말 음주단속에 걸렸을 때 그날 밤에 할 일"
+      },
+      {
+        "slug": "criminal-dui-second-offense",
+        "title": "음주운전 재범, 초범과 양형이 갈리는 지점"
       }
     ]
   },
@@ -392,6 +440,22 @@
       {
         "slug": "civil-commercial-premium",
         "title": "상가 권리금 회수 방해"
+      },
+      {
+        "slug": "civil-traffic-accident-special-act",
+        "title": "교통사고처리특례법 12대 중과실, 보험으로 안 끝나는 줄"
+      },
+      {
+        "slug": "civil-non-contact-traffic-accident",
+        "title": "비접촉교통사고 — 닿지 않았는데 책임이 생기는 경우"
+      },
+      {
+        "slug": "civil-traffic-accident-fault-ratio",
+        "title": "교통사고 과실비율, 보험사 숫자를 다툴 수 있나"
+      },
+      {
+        "slug": "civil-traffic-settlement-vs-criminal",
+        "title": "교통사고 합의, 보험합의와 형사합의를 나눠 보는 순서"
       }
     ]
   }
