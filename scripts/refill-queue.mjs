@@ -135,6 +135,21 @@ function validate(slug, known) {
   let d;
   try { d = JSON.parse(fs.readFileSync(f, 'utf8')); } catch (e) { return [`${slug} JSON 오류: ${e.message}`]; }
   const e = [];
+
+  /* 2026-12-11 301 로 넘어간 옛 주소를 초안이 걸면 여기서 잡는다.
+   * 발행일 seo-audit 이 막기는 하는데, 그때는 이미 큐에 들어간 뒤라
+   * 그날 나갈 글이 통째로 안 나간다. 실제로 닷새가 그렇게 멈췄다.
+   * _redirects 를 그대로 읽으므로 표가 늘면 검사도 따라온다. */
+  try {
+    const red = fs.readFileSync(path.join(ROOT, '_redirects'), 'utf8');
+    const olds = red.split(/\r?\n/).map((l) => l.trim().split(/\s+/))
+      .filter((x) => x[2] === '301' && x[0] && x[0].startsWith('/blog/'))
+      .map((x) => x[0].slice('/blog/'.length));
+    const whole = JSON.stringify(d);
+    const hit = olds.filter((o) => whole.includes(o));
+    if (hit.length) e.push(`${slug}: 301 로 넘어간 옛 주소를 링크함 — ${hit.join(', ')}`);
+  } catch { /* _redirects 가 없으면 검사하지 않는다 */ }
+
   for (const k of ['category', 'slug', 'keyword', 'title', 'description', 'lead', 'bodyHtml', 'faqs', 'related', 'publishAt']) {
     if (d[k] === undefined || d[k] === '' || d[k] === null) e.push(`${k} 없음`);
   }
@@ -210,6 +225,14 @@ ${rows}
   · 인포그래픽: <div class="infographic">...</div> (svg 속성만 홑따옴표, class 는 큰따옴표)
 - 도입부는 상담에서 겪는 구체적 장면 하나로 연다. 짧은 문단(1~2문장), 모바일 가독성 우선.
 - keyword 를 본문에 자연스럽게 4~8회. 결과 보장·승소율·단정 표현 금지.
+- **아래 주소는 301 로 넘어간 옛 주소다. 본문 링크에 절대 쓰지 마라.**
+  2026-12-11 이걸 건 초안 다섯 개 때문에 발행이 닷새 멈췄다.
+  seo-audit 이 막는데, 큐에 들어간 뒤에 막히니 그날 글이 통째로 안 나간다.
+  · /blog/police-investigation-first-response → /blog/jeonju-criminal-lawyer-early-response
+  · /blog/criminal-case-first-statement-checklist → /blog/jeonju-criminal-lawyer-early-response
+  · /blog/civil-lawsuit-evidence-checklist → /blog/civil-lawsuit-before-filing-checklist
+  · /blog/divorce-consultation-property-custody-guide → /blog/jeonju-divorce-lawyer-property-custody
+  · /blog/divorce-property-division-documents → /blog/jeonju-divorce-lawyer-property-custody
 - **keyword 의 지역을 실제로 다룬다.** 익산 키워드면 전주 이야기만 쓰지 말고, 익산에서 사건이
   어디로 가는지(관할 법원·검찰청, 이동 동선, 조사 일정 잡는 법)를 구체적으로 적는다.
   지역명만 제목에 붙이고 본문은 똑같은 일반론이면 검색엔진이 대량생성으로 보고 걸러낸다.
