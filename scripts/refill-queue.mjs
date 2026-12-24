@@ -142,9 +142,12 @@ function validate(slug, known) {
    * _redirects 를 그대로 읽으므로 표가 늘면 검사도 따라온다. */
   try {
     const red = fs.readFileSync(path.join(ROOT, '_redirects'), 'utf8');
+    // 목록 주소를 정리하는 규칙(/blog/ → /)은 슬러그가 비어 있다.
+    // 빈 문자열을 그대로 두면 includes 가 모든 글에 걸린다. 2026-12-24 그렇게 12편이 막혔다.
     const olds = red.split(/\r?\n/).map((l) => l.trim().split(/\s+/))
       .filter((x) => x[2] === '301' && x[0] && x[0].startsWith('/blog/'))
-      .map((x) => x[0].slice('/blog/'.length));
+      .map((x) => x[0].slice('/blog/'.length))
+      .filter((s) => s.length > 0);
     const whole = JSON.stringify(d);
     const hit = olds.filter((o) => whole.includes(o));
     if (hit.length) e.push(`${slug}: 301 로 넘어간 옛 주소를 링크함 — ${hit.join(', ')}`);
