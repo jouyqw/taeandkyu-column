@@ -6,7 +6,21 @@
     <atom:link href="https://column.taeandkyu.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>전주변호사가 정리한 형사·민사·이혼 사건의 준비 자료와 대응 순서</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 23 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>노동법변호사, 퇴사 후 연차수당을 못 받았다면</title>
+      <link>https://column.taeandkyu.com/blog/civil-unused-annual-leave-pay</link>
+      <guid isPermaLink="true">https://column.taeandkyu.com/blog/civil-unused-annual-leave-pay</guid>
+      <description>퇴사하면서 남은 연차를 돈으로 받지 못했다면 며칠이 발생했는지, 회사가 말하는 연차 사용 촉진이 적법했는지부터 확인해야 합니다. 노동청 진정과 민사소송 순서를 노동법변호사가 정리했습니다.</description>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>전주음주운전변호사, 면허취소 통지를 받았다면</title>
+      <link>https://column.taeandkyu.com/blog/criminal-dui-license-revocation</link>
+      <guid isPermaLink="true">https://column.taeandkyu.com/blog/criminal-dui-license-revocation</guid>
+      <description>음주운전 뒤 면허취소·정지 통지를 받았다면 형사처벌과 따로 흐르는 행정처분 기한, 생계형 이의신청과 행정심판의 차이, 전주에서 처분이 진행되는 순서를 전주음주운전변호사가 정리했습니다.</description>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>전주음주운전변호사, 음주측정을 거부했다면</title>
       <link>https://column.taeandkyu.com/blog/criminal-dui-measurement-refusal</link>
@@ -202,20 +216,6 @@
       <guid isPermaLink="true">https://column.taeandkyu.com/blog/criminal-school-violence-record-retention</guid>
       <description>학교폭력 조치는 호수에 따라 생활기록부 기재와 삭제 시점이 다릅니다. 전주학교폭력변호사가 1호부터 9호까지 남는 기간, 졸업 직전 삭제 심의, 90일 안에 해야 하는 불복 절차를 전주교육지원청 기준으로 정리했습니다.</description>
       <pubDate>Wed, 02 Dec 2026 15:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>익산변호사, 가족이 대신 상담해도 되나</title>
-      <link>https://column.taeandkyu.com/blog/criminal-iksan-lawyer-family-consult</link>
-      <guid isPermaLink="true">https://column.taeandkyu.com/blog/criminal-iksan-lawyer-family-consult</guid>
-      <description>본인이 시간을 내기 어려워 가족이 먼저 상담을 오는 경우가 많습니다. 가족이 대신 할 수 있는 일과 본인이 직접 해야 하는 일, 익산 사건의 수사·재판 동선, 가족이 나서다 생기는 문제까지 익산변호사의 시선으로 정리했습니다.</description>
-      <pubDate>Tue, 01 Dec 2026 15:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>군산변호사, 법원에 함께 가는 날은 언제인가</title>
-      <link>https://column.taeandkyu.com/blog/divorce-gunsan-court-attendance-days</link>
-      <guid isPermaLink="true">https://column.taeandkyu.com/blog/divorce-gunsan-court-attendance-days</guid>
-      <description>변호사를 선임하면 법원에 안 가도 되는지 묻는 분이 많습니다. 본인이 꼭 출석해야 하는 기일과 대리인만 가도 되는 기일, 군산지원 동선과 기일변경 방법을 군산변호사의 실무 경험으로 나눠 정리했습니다.</description>
-      <pubDate>Tue, 01 Dec 2026 15:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
