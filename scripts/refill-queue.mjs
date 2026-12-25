@@ -312,6 +312,12 @@ log(`─── 큐 점검 (KST ${TODAY}) ─── 큐 ${qn}편 · 발행글 ${b
   const per = CATS.map((c) => [c, (bank[c]?.topics || []).filter((t) => !done.has(t.slug)).length]);
   const left = per.reduce((a, [, n]) => a + n, 0);
   log(`배정표 남은 주제 ${left}편 (${per.map(([c, n]) => `${c} ${n}`).join(' · ')})`);
+  const BANK_LEFT = left;
+  // 2026-12-25 중앙 감시(publish-watch)가 읽는 숫자. 20개 밑이면 알린다.
+  try {
+    fs.writeFileSync(path.join(ROOT, '.bank-left'),
+      JSON.stringify({ left: BANK_LEFT, at: new Date().toISOString() }) + '\n');
+  } catch { }
   // 분야를 돌려 쓰므로 한 분야만 비어도 그 분야 글이 끊긴다. 합계와 분야별을 함께 본다.
   const thin = per.filter(([, n]) => n < 4).map(([c]) => c);
   if (left < 12 || thin.length) {
