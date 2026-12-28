@@ -42,6 +42,11 @@ jobs:
         if: steps.promote.outputs.published != '0'
         run: node scripts/link-hubs.mjs --write
 
+      # 새 글이 들어오면 고리가 한 칸씩 밀린다. 매번 다시 돌려야 모든 글이 고르게 받는다.
+      - name: 관련 칼럼 고리 연결
+        if: steps.promote.outputs.published != '0'
+        run: node scripts/link-ring.mjs --write
+
       - name: 피드 재생성
         if: steps.promote.outputs.published != '0'
         run: node scripts/generate-feeds.js
