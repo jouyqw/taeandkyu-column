@@ -102,6 +102,25 @@ for (const site of sites) {
   near.slice(0, 15).forEach((r) => console.log(
     `    ${String(Math.round(r.impressions)).padStart(5)}회  ${r.position.toFixed(1).padStart(5)}위  ${r.keys[0]}${pageOf(r.keys[0])}`));
 
+  /* AI 검색형 질의 — 문장으로 묻는 검색어.
+   *
+   * 2026-12-28 새로고침(interior-f5.com)에서 이런 줄이 나왔다.
+   *   "신혼집 예산이 300만 원대인데 이 안에서 맞출 수 있는 거실 패키지 어떤 거 있어?"  20회 7.3위
+   * 사람이 검색창에 이렇게 치지는 않는다. AI 검색 쪽에서 들어온 질의다.
+   * 그래서 따로 센다 — 이 줄이 늘면 AI 검색에 걸리고 있다는 뜻이고,
+   * 어떤 글이 걸리는지 보면 어떤 꼴로 써야 하는지도 같이 나온다. */
+  const ASK = /[?？]|어떤|어떻게|인가요|할까요|되나요|뭐가|무엇|왜 |얼마|알려줘|추천해|가능한가|해야 ?하나/;
+  const conversational = sorted.filter((r) => r.keys[0].length >= 12 && ASK.test(r.keys[0]));
+  if (conversational.length) {
+    const imp = conversational.reduce((a, r) => a + r.impressions, 0);
+    const clk = conversational.reduce((a, r) => a + r.clicks, 0);
+    console.log(`\n  — AI 검색형 질의 ${conversational.length}개 · 노출 ${imp}회 · 클릭 ${clk} —`);
+    conversational.slice(0, 10).forEach((r) => console.log(
+      `    ${String(Math.round(r.impressions)).padStart(5)}회  ${r.position.toFixed(1).padStart(5)}위  ${r.keys[0].slice(0, 70)}${pageOf(r.keys[0])}`));
+  } else {
+    console.log('\n  — AI 검색형 질의 0개 —');
+  }
+
   // 노출은 큰데 클릭이 없는 것 = 제목·설명이 안 먹히는 자리
   const noClick = sorted.filter((r) => r.impressions >= 20 && r.clicks === 0 && r.position <= 20);
   if (noClick.length) {
