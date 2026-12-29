@@ -22,8 +22,13 @@
     }
   ],
   "related": [
-    {"href": "/blog/jeonju-criminal-lawyer-early-response", "label": "전주 형사사건, 초기 대응이 중요한 이유"},
-    {"href": "/blog/jeonju-criminal-lawyer-police-investigation-manual", "label": "경찰 조사 받기 전에 확인할 것"}
-  ],
-  "publishAt": "2026-12-30"
+    {
+      "href": "/blog/jeonju-criminal-lawyer-early-response",
+      "label": "전주 형사사건, 초기 대응이 중요한 이유"
+    },
+    {
+      "href": "/blog/jeonju-criminal-lawyer-police-investigation-manual",
+      "label": "경찰 조사 받기 전에 확인할 것"
+    }
+  ]
 }
