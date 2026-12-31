@@ -22,8 +22,13 @@
     }
   ],
   "related": [
-    {"href": "/blog/divorce-위자료-주장-전-필요한-자료-기본-준비-2026-07-06", "label": "위자료 주장 전 필요한 자료"},
-    {"href": "/blog/jeonju-divorce-lawyer-property-custody", "label": "이혼 상담 전 재산·양육 준비"}
-  ],
-  "publishAt": "2027-01-01"
+    {
+      "href": "/blog/divorce-위자료-주장-전-필요한-자료-기본-준비-2026-07-06",
+      "label": "위자료 주장 전 필요한 자료"
+    },
+    {
+      "href": "/blog/jeonju-divorce-lawyer-property-custody",
+      "label": "이혼 상담 전 재산·양육 준비"
+    }
+  ]
 }
